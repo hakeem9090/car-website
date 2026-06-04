@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELOCITY | Modern Hypercars</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">VELOCITY<span>.</span></div>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#showroom">Showroom</a>
+            <a href="#footer">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <div class="cart-icon-wrapper" id="cart-toggle">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+
+        <div class="cart-sidebar" id="cart-sidebar">
+            <div class="cart-header">
+                <h3>Your Garage</h3>
+                <i class="fa-solid fa-xmark" id="cart-close"></i>
+            </div>
+            <div class="cart-items" id="cart-items">
+                </div>
+            <div class="promo-section">
+                <input type="text" id="promo-input" placeholder="Enter Promo Code">
+                <button id="apply-promo">Apply</button>
+            </div>
+            <div class="cart-footer">
+                <div class="price-row">
+                    <span>Subtotal:</span>
+                    <span id="subtotal-price">$0</span>
+                </div>
+                <div class="price-row discount-row hidden" id="discount-row">
+                    <span>Discount (50%):</span>
+                    <span id="discount-amount">-$0</span>
+                </div>
+                <div class="price-row total-row">
+                    <span>Total:</span>
+                    <span id="total-price">$0</span>
+                </div>
+                <button class="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>The Future of Fast</h1>
+            <p>Experience the pinnacle of automotive engineering and electric performance.</p>
+            <a href="#showroom" class="cta-btn">Explore Fleet</a>
+        </div>
+    </section>
+
+    <main id="showroom" class="showroom-container">
+        <h2 class="section-title">Current Inventory</h2>
+        <div class="car-grid" id="car-grid">
+            </div>
+    </main>
+
+    <footer id="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>VELOCITY<span>.</span></h3>
+                <p>Redefining luxury electric mobility since 2026.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Privacy Policy</a>
+                <a href="#home">Terms of Service</a>
+                <a href="#home">Careers</a>
+            </div>
+            <div class="footer-socials">
+                <h4>Follow Us</h4>
+                <div class="icons">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 VELOCITY Inc. All rights reserved. Use code <strong>DRIVE50</strong> for 50% off.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
